@@ -1,0 +1,70 @@
+# 🔐 Environment variables
+.env
+.env.*
+*.env
+
+# 🐍 Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 📦 Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# 🧪 Pytest / testing
+.pytest_cache/
+coverage/
+htmlcov/
+
+# 📊 ML model files (optional - include if large)
+*.joblib
+*.pkl
+*.h5
+
+# 🗄️ Database
+*.db
+*.sqlite3
+
+# 📁 Logs
+*.log
+
+# 🧠 IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🖥️ OS files
+.DS_Store
+Thumbs.db
+
+# 📦 Build / dist
+build/
+dist/
+*.egg-info/
+
+# 🔥 Temporary files
+*.tmp
+*.bak
+
+# 🧪 Jupyter notebooks (optional)
+.ipynb_checkpoints/
+
+# 📁 Uploads / generated files
+uploads/
+exports/
+processed/
+
+# 🔑 Secrets / keys
+*.pem
+*.key
+*.crt
+
+# 🐳 Docker (if you add later)
+docker-compose.override.yml
+
+# 📄 Bruno (optional - ignore local configs)
+.bruno/
